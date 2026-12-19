@@ -1,0 +1,15 @@
+Employee ID,First Name,Last Name,Department,Job Title,Email,Phone,City,Joining Date,Salary
+1001,Rahul,Sharma,IT,Data Engineer,rahul.sharma@example.com,9876543210,Hyderabad,2023-01-15,650000
+1002,Priya,Patel,HR,HR Executive,priya.patel@example.com,9876543211,Pune,2022-07-10,500000
+1003,Amit,Verma,Finance,Accountant,amit.verma@example.com,9876543212,Mumbai,2021-11-05,580000
+1004,Neha,Reddy,IT,Software Engineer,neha.reddy@example.com,9876543213,Bengaluru,2024-03-20,720000
+1005,Karan,Singh,Sales,Sales Executive,karan.singh@example.com,9876543214,Delhi,2023-09-01,540000
+1006,Sneha,Joshi,IT,Data Analyst,sneha.joshi@example.com,9876543215,Chennai,2022-05-18,610000
+1007,Vikram,Nair,Operations,Operations Manager,vikram.nair@example.com,9876543216,Kochi,2020-08-12,900000
+1008,Anjali,Gupta,Marketing,Marketing Executive,anjali.gupta@example.com,9876543217,Noida,2024-01-08,560000
+1009,Rohit,Kulkarni,IT,DevOps Engineer,rohit.k@example.com,9876543218,Hyderabad,2021-06-30,800000
+1010,Pooja,Mehta,Support,Support Engineer,pooja.mehta@example.com,9876543219,Ahmedabad,2023-04-14,520000
+1003,Amit,Verma,Finance,Accountant,amit.verma@example.com,9876543212,Mumbai,2021-11-05,580000
+1006,Sneha,Joshi,IT,Data Analyst,sneha.joshi@example.com,9876543215,Chennai,2022-05-18,610000
+1005,Karan,Singh,Sales,Sales Executive,karan.singh@example.com,9876543214,Delhi,2023-09-01,560000
+1011,Rahul,Sharma,IT,Data Engineer,rahul.sharma@example.com,9876543220,Hyderabad,2025-02-01,680000
